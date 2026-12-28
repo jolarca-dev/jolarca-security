@@ -5,6 +5,7 @@ Behavioural contract for AI coding agents on **jolarca-security** — the
 what evidence is required" layer; where they conflict, `AGENTS.md` wins.
 
 ## Architecture — module boundaries & layering
+
 - Respect existing module boundaries; do not reach across layers. Keep domain
   logic independent of I/O, transport and persistence adapters.
 - Dependencies point inward: adapters depend on the core, never the reverse.
@@ -12,6 +13,7 @@ what evidence is required" layer; where they conflict, `AGENTS.md` wins.
 - Prefer editing existing modules over creating parallel ones.
 
 ## Conventions — naming, errors, tests
+
 - Naming: descriptive and domain-first; match surrounding style and idiom.
 - Error handling: fail loudly at the boundary; no silent except / ignore.
 - Tests: every new behaviour ships with a unit test; assert observable state and
